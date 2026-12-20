@@ -1,0 +1,2 @@
+timestamp,observation_valid,homography_valid,marker_ids,inlier_count,mean_error_cm,max_error_cm,O1_status,O1_position,O2_status,O2_position,O3_status,O3_position,planning_allowed,execution_results
+2026-12-18T21:18:07,False,True,"[6, 8, 3]",11,0.37620219588279724,0.7707170844078064,ambiguous,,localized,"(37.416160583496094, 28.563709259033203)",localized,"(28.851396560668945, 32.40969467163086)",False,{}

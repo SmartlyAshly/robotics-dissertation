@@ -1,0 +1,1658 @@
+Unified workspace perception started.
+ArUco + Colour segmentation + Workspace localization active.
+Press Q to stop.
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.523 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.84 cm, Y = 35.50 cm
+O3: X = 30.43 cm, Y = 33.75 cm
+
+--- Planner Current State ---
+{'O2': (39.8416862487793, 35.499420166015625), 'O3': (30.42579460144043, 33.75398254394531)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.45 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 40.22 cm, Y = 36.01 cm
+O3: X = 30.01 cm, Y = 34.62 cm
+
+--- Planner Current State ---
+{'O2': (40.217185974121094, 36.011905670166016), 'O3': (30.009143829345703, 34.62468338012695)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.513 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.77 cm, Y = 37.63 cm
+O3: X = 30.09 cm, Y = 35.42 cm
+
+--- Planner Current State ---
+{'O2': (39.76970291137695, 37.628292083740234), 'O3': (30.094104766845703, 35.42323303222656)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.525 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.83 cm, Y = 37.51 cm
+O3: X = 30.14 cm, Y = 35.30 cm
+
+--- Planner Current State ---
+{'O2': (39.83220672607422, 37.51140213012695), 'O3': (30.13819694519043, 35.29691696166992)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.53 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.66 cm, Y = 37.12 cm
+O3: X = 30.12 cm, Y = 34.91 cm
+
+--- Planner Current State ---
+{'O2': (39.663536071777344, 37.12417984008789), 'O3': (30.123159408569336, 34.91264724731445)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.352 cm
+O1: X = 22.74 cm, Y = 30.36 cm
+O2: X = 37.28 cm, Y = 26.46 cm
+O3: X = 30.53 cm, Y = 27.99 cm
+
+--- Planner Current State ---
+{'O1': (22.7427921295166, 30.362977981567383), 'O2': (37.284141540527344, 26.460819244384766), 'O3': (30.5283145904541, 27.985301971435547)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (22.7427921295166, 30.362977981567383) | Goal: (30, 70)
+TASK 2: O2 | Start: (37.284141540527344, 26.460819244384766) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.5283145904541, 27.985301971435547) | Goal: (45, 55)
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.343 cm
+O1: X = 22.85 cm, Y = 30.43 cm
+O2: Position unavailable (status: ambiguous)
+O3: X = 30.48 cm, Y = 28.01 cm
+
+--- Planner Current State ---
+{'O1': (22.851449966430664, 30.430078506469727), 'O3': (30.478361129760742, 28.008108139038086)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'ambiguous', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O2']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.358 cm
+O1: X = 22.87 cm, Y = 29.97 cm
+O2: X = 36.92 cm, Y = 26.22 cm
+O3: X = 30.46 cm, Y = 27.61 cm
+
+--- Planner Current State ---
+{'O1': (22.866682052612305, 29.965890884399414), 'O2': (36.91970443725586, 26.22006607055664), 'O3': (30.459522247314453, 27.606416702270508)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (22.866682052612305, 29.965890884399414) | Goal: (30, 70)
+TASK 2: O2 | Start: (36.91970443725586, 26.22006607055664) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.459522247314453, 27.606416702270508) | Goal: (45, 55)
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.392 cm
+O1: X = 23.07 cm, Y = 30.42 cm
+O2: X = 37.29 cm, Y = 26.51 cm
+O3: X = 30.72 cm, Y = 27.95 cm
+
+--- Planner Current State ---
+{'O1': (23.06683921813965, 30.422365188598633), 'O2': (37.29262924194336, 26.513656616210938), 'O3': (30.72166633605957, 27.946260452270508)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (23.06683921813965, 30.422365188598633) | Goal: (30, 70)
+TASK 2: O2 | Start: (37.29262924194336, 26.513656616210938) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.72166633605957, 27.946260452270508) | Goal: (45, 55)
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.346 cm
+O1: X = 22.99 cm, Y = 29.77 cm
+O2: X = 36.82 cm, Y = 26.07 cm
+O3: X = 30.45 cm, Y = 27.44 cm
+
+--- Planner Current State ---
+{'O1': (22.988365173339844, 29.765913009643555), 'O2': (36.82128143310547, 26.069841384887695), 'O3': (30.450836181640625, 27.44437026977539)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (22.988365173339844, 29.765913009643555) | Goal: (30, 70)
+TASK 2: O2 | Start: (36.82128143310547, 26.069841384887695) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.450836181640625, 27.44437026977539) | Goal: (45, 55)
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.336 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 36.97 cm, Y = 26.02 cm
+O3: X = 30.48 cm, Y = 27.32 cm
+
+--- Planner Current State ---
+{'O2': (36.97008514404297, 26.022436141967773), 'O3': (30.48235321044922, 27.322216033935547)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.388 cm
+O1: Position unavailable (status: ambiguous)
+O2: Position unavailable (status: ambiguous)
+O3: X = 30.60 cm, Y = 27.64 cm
+
+--- Planner Current State ---
+{'O3': (30.600936889648438, 27.64380645751953)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'ambiguous', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.376 cm
+O1: X = 23.23 cm, Y = 29.82 cm
+O2: X = 36.99 cm, Y = 26.06 cm
+O3: X = 30.66 cm, Y = 27.46 cm
+
+--- Planner Current State ---
+{'O1': (23.22800636291504, 29.817800521850586), 'O2': (36.988731384277344, 26.061311721801758), 'O3': (30.659568786621094, 27.459348678588867)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (23.22800636291504, 29.817800521850586) | Goal: (30, 70)
+TASK 2: O2 | Start: (36.988731384277344, 26.061311721801758) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.659568786621094, 27.459348678588867) | Goal: (45, 55)
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.439 cm
+O1: Position unavailable (status: ambiguous)
+O2: Position unavailable (status: ambiguous)
+O3: X = 29.90 cm, Y = 35.60 cm
+
+--- Planner Current State ---
+{'O3': (29.900684356689453, 35.598304748535156)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'ambiguous', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.524 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.98 cm, Y = 36.82 cm
+O3: X = 30.40 cm, Y = 34.69 cm
+
+--- Planner Current State ---
+{'O2': (39.98410415649414, 36.823429107666016), 'O3': (30.401304244995117, 34.68535232543945)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.535 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 40.48 cm, Y = 35.43 cm
+O3: X = 30.99 cm, Y = 33.73 cm
+
+--- Planner Current State ---
+{'O2': (40.47981262207031, 35.426395416259766), 'O3': (30.988948822021484, 33.73165512084961)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.512 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.67 cm, Y = 37.27 cm
+O3: X = 30.00 cm, Y = 35.07 cm
+
+--- Planner Current State ---
+{'O2': (39.66951370239258, 37.26528549194336), 'O3': (29.996091842651367, 35.06916427612305)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.513 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.74 cm, Y = 37.08 cm
+O3: X = 30.00 cm, Y = 34.78 cm
+
+--- Planner Current State ---
+{'O2': (39.73890686035156, 37.07992172241211), 'O3': (30.001367568969727, 34.78401184082031)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.517 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.78 cm, Y = 37.41 cm
+O3: X = 30.14 cm, Y = 35.15 cm
+
+--- Planner Current State ---
+{'O2': (39.78046417236328, 37.413116455078125), 'O3': (30.14014434814453, 35.14777374267578)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.508 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.54 cm, Y = 37.06 cm
+O3: X = 29.95 cm, Y = 34.82 cm
+
+--- Planner Current State ---
+{'O2': (39.54062271118164, 37.0635871887207), 'O3': (29.945096969604492, 34.82329559326172)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.528 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 40.01 cm, Y = 37.02 cm
+O3: X = 30.25 cm, Y = 35.14 cm
+
+--- Planner Current State ---
+{'O2': (40.01066970825195, 37.02337646484375), 'O3': (30.245485305786133, 35.139530181884766)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6, 3]
+RANSAC inliers: 10
+Mean reprojection error: 0.578 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 42.49 cm, Y = 33.87 cm
+O3: X = 31.25 cm, Y = 37.41 cm
+
+--- Planner Current State ---
+{'O2': (42.489131927490234, 33.87476348876953), 'O3': (31.251487731933594, 37.40620422363281)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.524 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.53 cm, Y = 37.70 cm
+O3: X = 29.99 cm, Y = 35.24 cm
+
+--- Planner Current State ---
+{'O2': (39.52643585205078, 37.701934814453125), 'O3': (29.988813400268555, 35.24321746826172)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.524 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.87 cm, Y = 36.47 cm
+O3: X = 30.13 cm, Y = 34.54 cm
+
+--- Planner Current State ---
+{'O2': (39.872196197509766, 36.469154357910156), 'O3': (30.129234313964844, 34.536197662353516)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.531 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.64 cm, Y = 36.48 cm
+O3: X = 29.99 cm, Y = 34.62 cm
+
+--- Planner Current State ---
+{'O2': (39.64472961425781, 36.482295989990234), 'O3': (29.985187530517578, 34.61594009399414)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.536 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.72 cm, Y = 37.21 cm
+O3: X = 30.03 cm, Y = 35.01 cm
+
+--- Planner Current State ---
+{'O2': (39.723876953125, 37.214378356933594), 'O3': (30.02774429321289, 35.008670806884766)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.523 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.95 cm, Y = 36.78 cm
+O3: X = 30.35 cm, Y = 34.69 cm
+
+--- Planner Current State ---
+{'O2': (39.94868850708008, 36.781639099121094), 'O3': (30.351593017578125, 34.69478988647461)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.508 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.72 cm, Y = 37.40 cm
+O3: Position unavailable (status: ambiguous)
+
+--- Planner Current State ---
+{'O2': (39.72171401977539, 37.3995246887207)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'ambiguous'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [2, 6]
+RANSAC inliers: 8
+Mean reprojection error: 0.519 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 39.74 cm, Y = 37.92 cm
+O3: X = 30.22 cm, Y = 35.45 cm
+
+--- Planner Current State ---
+{'O2': (39.740440368652344, 37.91684341430664), 'O3': (30.219566345214844, 35.44948196411133)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.357 cm
+O1: X = 22.88 cm, Y = 30.26 cm
+O2: X = 37.08 cm, Y = 26.29 cm
+O3: X = 30.55 cm, Y = 27.64 cm
+
+--- Planner Current State ---
+{'O1': (22.8836727142334, 30.258838653564453), 'O2': (37.07856369018555, 26.286890029907227), 'O3': (30.553152084350586, 27.638031005859375)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (22.8836727142334, 30.258838653564453) | Goal: (30, 70)
+TASK 2: O2 | Start: (37.07856369018555, 26.286890029907227) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.553152084350586, 27.638031005859375) | Goal: (45, 55)
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.356 cm
+O1: X = 23.03 cm, Y = 29.89 cm
+O2: X = 37.31 cm, Y = 26.23 cm
+O3: Position unavailable (status: ambiguous)
+
+--- Planner Current State ---
+{'O1': (23.0289363861084, 29.888259887695312), 'O2': (37.3117561340332, 26.228116989135742)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'ambiguous'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.376 cm
+O1: Position unavailable (status: ambiguous)
+O2: X = 37.00 cm, Y = 26.16 cm
+O3: X = 30.58 cm, Y = 27.75 cm
+
+--- Planner Current State ---
+{'O2': (37.00175094604492, 26.155651092529297), 'O3': (30.582866668701172, 27.75157928466797)}
+
+--- Planner Object Status ---
+{'O1': 'ambiguous', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Localization unavailable.
+Reason: Insufficient marker correspondences
+
+--- Planner Current State ---
+{}
+
+--- Planner Object Status ---
+{'O1': 'localization_unavailable', 'O2': 'localization_unavailable', 'O3': 'localization_unavailable'}
+
+--- Live Planning Status ---
+Planning unavailable.
+Objects requiring valid localization: ['O1', 'O2', 'O3']
+
+--- Workspace Object Positions ---
+Detected marker IDs: [6, 3]
+RANSAC inliers: 8
+Mean reprojection error: 0.36 cm
+O1: X = 23.01 cm, Y = 29.96 cm
+O2: X = 37.19 cm, Y = 26.25 cm
+O3: X = 30.65 cm, Y = 27.39 cm
+
+--- Planner Current State ---
+{'O1': (23.005077362060547, 29.963260650634766), 'O2': (37.190345764160156, 26.254444122314453), 'O3': (30.654930114746094, 27.389673233032227)}
+
+--- Planner Object Status ---
+{'O1': 'localized', 'O2': 'localized', 'O3': 'localized'}
+
+--- Live Planning Status ---
+Planning input: VALID
+Generated tasks: 3
+TASK 1: O1 | Start: (23.005077362060547, 29.963260650634766) | Goal: (30, 70)
+TASK 2: O2 | Start: (37.190345764160156, 26.254444122314453) | Goal: (50, 70)
+TASK 3: O3 | Start: (30.654930114746094, 27.389673233032227) | Goal: (45, 55)
+
+Unified perception stopped.
+Total frames: 2220
+Average FPS: 20.17

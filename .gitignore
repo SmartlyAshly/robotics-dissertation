@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Python cache and compiled files
+*.pyo
+*.pyd
+
+# Temporary/editor files
+*~
+*.swp
+*.tmp
+
+# Local environment and credentials
+.env.*
+!.env.example
